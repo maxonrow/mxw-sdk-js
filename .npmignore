@@ -7,3 +7,11 @@ package-lock.json
 tsconfig.json
 .babelrc
 .vscode/
+env/
+.env
+.env.*
+*.tgz
+.DS_Store
+.idea/
+coverage/
+.nyc_output/

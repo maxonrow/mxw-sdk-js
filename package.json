@@ -1,9 +1,15 @@
 {
   "name": "mxw-sdk-js",
-  "version": "1.0.7-rc.1",
+  "version": "1.0.7-rc.2",
   "description": "Maxonrow blockchain SDK",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "CHANGELOG.md",
+    "LICENSE",
+    "README.md"
+  ],
   "scripts": {
     "dist": "npm run build; npm run dist-publish",
     "dist-publish": "npm publish --access public",
