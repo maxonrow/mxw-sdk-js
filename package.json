@@ -29,6 +29,7 @@
     "test-utils": "mocha --timeout 60000 -r ts-node/register tests/test-0600-utils.ts",
     "test-object": "mocha --timeout 60000 -r ts-node/register tests/test-0601-object.ts",
     "test-crypto": "mocha --timeout 60000 -r ts-node/register tests/test-0610-crypto.ts",
+    "test-uuid11-keystore-compat": "mocha --timeout 120000 -r ts-node/register tests/test-0900-uuid11-keystore-compat.ts",
     "test-constants": "mocha --timeout 60000 -r ts-node/register tests/test-0610-constants.ts",
     "test-non-fungible-token": "mocha --timeout 60000 -r ts-node/register tests/test-0800-non-fungible-token.ts",
     "dist-test": "npm run build && mocha --timeout 60000 -r ts-node/register tests/test-*.ts",
