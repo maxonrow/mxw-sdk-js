@@ -1,0 +1,89 @@
+{
+  "provenance": {
+    "package": "mxw-sdk-js",
+    "version": "1.0.6",
+    "uuidDeclared": "^3.4.0",
+    "resolvedUuid": "3.4.0",
+    "measuredWithNode": "v22.21.0",
+    "measuredOn": "2026-12-01",
+    "how": "Every value below was measured from the published mxw-sdk-js 1.0.6 installed on its own dependency tree in a scratch directory, with the fixed inputs listed here. They describe what 1.0.6 produced, which is what this package must keep producing.",
+    "sanitisation": "No private key, no mnemonic, no keystore payload and no password is stored in this file. The wallet address and the signature are outputs of a wallet derived at run time from the test mnemonic already committed in tests/test-0200-wallet.ts. The keystore shape was measured from a throwaway wallet minted during measurement; only its structure and byte length are recorded here, never its contents.",
+    "inputs": {
+      "message": "{\"domain\":\"MXW\",\"timestamp\":1700000000,\"action\":\"rc-promotion-gate\"}",
+      "sha256Input": "mxw-rc-promotion-probe-1234",
+      "pbkdf2": {
+        "component1": "any strong password",
+        "component2": "anything is ok",
+        "iterations": 8192,
+        "keylen": 32,
+        "algo": "sha256"
+      },
+      "bigNumberInput": "12345",
+      "bigNumberDecimalInput": "123456789012345678901234567890"
+    },
+    "note106": "In 1.0.6 utils.computeAddress(privateKey) and the wallet's own address are different strings; both are recorded so a change in either is visible."
+  },
+  "crypto": {
+    "address": "mxw1m5qg7swt85y7h90evp75h48ah7kq4d9qnshlg5",
+    "publicKeyOfTestWallet": "0x04257c8233b8792ffef804e65222862768bc3eaeb7760cea08249236a4ba89d7413e4a99cf2188d1a5b48ed506506095db800c080aed4724b7b2845a4578b095cc",
+    "addressOfTestWalletPublicKey": "mxw1m5qg7swt85y7h90evp75h48ah7kq4d9qnshlg5",
+    "sharedSecretOfTestWallet": "0x784253257a93d04da3cf1013723cb9b86b224149db314ee0b672433e4418a1ff",
+    "sha256": "0x1b9083e28d87a26b23320a3cf18f13f728df6225246309cc8ac4ab6a1639cb60",
+    "keccak256": "0x420c5a8ccce00db47424c1083647a7bfbc42928b9beaf46d3fda5d240ee624cb",
+    "base64": "bXh3LXJjLXByb21vdGlvbi1wcm9iZS0xMjM0",
+    "toUtf8BytesHex": "0x6d78772d72632d70726f6d6f74696f6e2d70726f62652d31323334",
+    "hashMessageHex": "0xf3872162f005ea1d157ee1ec45890be03f0ea096791ea91b2f961afe3ebe104e",
+    "pbkdf2": "0xfae4c03b859044d6a008918464f66c08fa5baba8f5908855d26c579c260ad78d",
+    "bigNumberToString": "12345",
+    "bigNumberViaString": "12345",
+    "addressOfTestWalletPrivateKey": "mxw15apufyhja4602dn4pm52r26zr452jzw8c3ffe7yslxs54eehncqqzr37j6",
+    "bigNumberDecimalString": "123456789012345678901234567890",
+    "bigNumberDecimalViaString": "123456789012345678901234567890"
+  },
+  "signature": {
+    "digestSignature": {
+      "recoveryParam": 0,
+      "r": "0xb4618b23bca2b0b1d80a97348baef4c9614e21705b8f75fa4c350a27e5275568",
+      "s": "0x120589039e1285548d4a742b9893f1cbb448ee4ecc45b1803e0d1757217b8ccb",
+      "v": 27
+    },
+    "verifyMessage": "mxw1m5qg7swt85y7h90evp75h48ah7kq4d9qnshlg5"
+  },
+  "keystoreShape106": {
+    "bytes": 759,
+    "version": 3,
+    "topKeys": [
+      "Crypto",
+      "address",
+      "id",
+      "version",
+      "x-mxw"
+    ],
+    "cryptoKeys": [
+      "cipher",
+      "cipherparams",
+      "ciphertext",
+      "kdf",
+      "kdfparams",
+      "mac"
+    ],
+    "cipherparamsKeys": [
+      "iv"
+    ],
+    "kdf": "scrypt",
+    "cipher": "aes-256-ctr",
+    "xMxwKeys": [
+      "client",
+      "filename",
+      "mnemonicCiphertext",
+      "mnemonicCounter",
+      "path",
+      "version"
+    ]
+  },
+  "secretStorageDecrypt106AcceptedShapes": {
+    "string": "accepted",
+    "Buffer": "accepted",
+    "parsed-object": "rejected (expects the JSON text)"
+  }
+}

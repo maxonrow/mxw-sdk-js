@@ -1,6 +1,6 @@
 'use strict';
 
-import { version } from "./mxw";
+import { version } from "./_version";
 
 // Object not initialized
 export const NOT_INITIALIZED = 'NOT_INITIALIZED';
